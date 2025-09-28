@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "name": "Hundru Falls",
+    "category": "Waterfall",
+    "status": "Open",
+    "visitorsThisMonth": 18200,
+    "capacityLimit": 20000,
+    "reviewer": "Tourism Dept. Ranchi"
+  },
+  {
+    "id": 2,
+    "name": "Betla National Park",
+    "category": "Wildlife",
+    "status": "Open",
+    "visitorsThisMonth": 15600,
+    "capacityLimit": 18000,
+    "reviewer": "Forest Dept."
+  },
+  {
+    "id": 3,
+    "name": "Baidyanath Dham Temple",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 22300,
+    "capacityLimit": 25000,
+    "reviewer": "Deoghar Tourism"
+  },
+  {
+    "id": 4,
+    "name": "Dassam Falls",
+    "category": "Waterfall",
+    "status": "Seasonal",
+    "visitorsThisMonth": 7400,
+    "capacityLimit": 15000,
+    "reviewer": "Water Dept."
+  },
+  {
+    "id": 5,
+    "name": "Netarhat Hills",
+    "category": "Hill Station",
+    "status": "Open",
+    "visitorsThisMonth": 9200,
+    "capacityLimit": 12000,
+    "reviewer": "Tourism Dept. Latehar"
+  },
+  {
+    "id": 6,
+    "name": "Patratu Valley",
+    "category": "Scenic Drive",
+    "status": "Open",
+    "visitorsThisMonth": 10400,
+    "capacityLimit": 13000,
+    "reviewer": "Transport Dept."
+  },
+  {
+    "id": 7,
+    "name": "Jonha Falls",
+    "category": "Waterfall",
+    "status": "Open",
+    "visitorsThisMonth": 6700,
+    "capacityLimit": 10000,
+    "reviewer": "Tourism Dept."
+  },
+  {
+    "id": 8,
+    "name": "Parasnath Hills",
+    "category": "Pilgrimage",
+    "status": "Open",
+    "visitorsThisMonth": 13400,
+    "capacityLimit": 16000,
+    "reviewer": "Giridih Tourism"
+  },
+  {
+    "id": 9,
+    "name": "Shikharji",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 12100,
+    "capacityLimit": 15000,
+    "reviewer": "Religious Affairs"
+  },
+  {
+    "id": 10,
+    "name": "Maithon Dam",
+    "category": "Lake/Dam",
+    "status": "Open",
+    "visitorsThisMonth": 8800,
+    "capacityLimit": 12000,
+    "reviewer": "Water Dept."
+  },
+  {
+    "id": 11,
+    "name": "Pahari Mandir",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 11200,
+    "capacityLimit": 14000,
+    "reviewer": "Ranchi Tourism"
+  },
+  {
+    "id": 12,
+    "name": "Tagore Hill",
+    "category": "Heritage",
+    "status": "Open",
+    "visitorsThisMonth": 5300,
+    "capacityLimit": 9000,
+    "reviewer": "Culture Dept."
+  },
+  {
+    "id": 13,
+    "name": "Nakshatra Van",
+    "category": "Garden",
+    "status": "Open",
+    "visitorsThisMonth": 6200,
+    "capacityLimit": 8500,
+    "reviewer": "Forest Dept."
+  },
+  {
+    "id": 14,
+    "name": "Rock Garden",
+    "category": "Recreational",
+    "status": "Open",
+    "visitorsThisMonth": 7100,
+    "capacityLimit": 9500,
+    "reviewer": "Urban Development"
+  },
+  {
+    "id": 15,
+    "name": "Udhwa Lake Bird Sanctuary",
+    "category": "Wildlife",
+    "status": "Seasonal",
+    "visitorsThisMonth": 3900,
+    "capacityLimit": 7000,
+    "reviewer": "Wildlife Dept."
+  },
+  {
+    "id": 16,
+    "name": "Rajrappa Temple",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 9100,
+    "capacityLimit": 12000,
+    "reviewer": "Ramgarh Tourism"
+  },
+  {
+    "id": 17,
+    "name": "Palamau Fort",
+    "category": "Heritage",
+    "status": "Open",
+    "visitorsThisMonth": 4600,
+    "capacityLimit": 8000,
+    "reviewer": "Archaeology Dept."
+  },
+  {
+    "id": 18,
+    "name": "Trikut Pahar",
+    "category": "Hill/Adventure",
+    "status": "Open",
+    "visitorsThisMonth": 7500,
+    "capacityLimit": 11000,
+    "reviewer": "Deoghar Tourism"
+  },
+  {
+    "id": 19,
+    "name": "Jagannath Temple",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 8400,
+    "capacityLimit": 11500,
+    "reviewer": "Tourism Dept."
+  },
+  {
+    "id": 20,
+    "name": "Dimna Lake",
+    "category": "Lake",
+    "status": "Open",
+    "visitorsThisMonth": 9800,
+    "capacityLimit": 13000,
+    "reviewer": "Jamshedpur Tourism"
+  },
+  {
+    "id": 21,
+    "name": "Hirni Falls",
+    "category": "Waterfall",
+    "status": "Open",
+    "visitorsThisMonth": 7200,
+    "capacityLimit": 10000,
+    "reviewer": "Forest Dept."
+  },
+  {
+    "id": 22,
+    "name": "Sun Temple",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 8800,
+    "capacityLimit": 12000,
+    "reviewer": "Tourism Dept."
+  },
+  {
+    "id": 23,
+    "name": "Topchanchi Lake",
+    "category": "Lake",
+    "status": "Open",
+    "visitorsThisMonth": 6400,
+    "capacityLimit": 9000,
+    "reviewer": "Dhanbad Tourism"
+  },
+  {
+    "id": 24,
+    "name": "Sita Falls",
+    "category": "Waterfall",
+    "status": "Seasonal",
+    "visitorsThisMonth": 4100,
+    "capacityLimit": 8000,
+    "reviewer": "Water Dept."
+  },
+  {
+    "id": 25,
+    "name": "Rajmahal Hills",
+    "category": "Hill Station",
+    "status": "Open",
+    "visitorsThisMonth": 7100,
+    "capacityLimit": 10000,
+    "reviewer": "Sahibganj Tourism"
+  },
+  {
+    "id": 26,
+    "name": "Khunti Falls",
+    "category": "Waterfall",
+    "status": "Open",
+    "visitorsThisMonth": 5200,
+    "capacityLimit": 8500,
+    "reviewer": "Khunti Tourism"
+  },
+  {
+    "id": 27,
+    "name": "Lugu Buru Hill",
+    "category": "Pilgrimage",
+    "status": "Open",
+    "visitorsThisMonth": 5900,
+    "capacityLimit": 8500,
+    "reviewer": "Tribal Affairs Dept."
+  },
+  {
+    "id": 28,
+    "name": "Bhatinda Falls",
+    "category": "Waterfall",
+    "status": "Open",
+    "visitorsThisMonth": 6800,
+    "capacityLimit": 9500,
+    "reviewer": "Tourism Dept."
+  },
+  {
+    "id": 29,
+    "name": "Khandoli Dam",
+    "category": "Lake/Dam",
+    "status": "Open",
+    "visitorsThisMonth": 8700,
+    "capacityLimit": 12000,
+    "reviewer": "Giridih Tourism"
+  },
+  {
+    "id": 30,
+    "name": "Lawapani Caves",
+    "category": "Heritage",
+    "status": "Open",
+    "visitorsThisMonth": 3900,
+    "capacityLimit": 7000,
+    "reviewer": "Archaeology Dept."
+  },
+  {
+    "id": 31,
+    "name": "Parasnath Temple",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 9300,
+    "capacityLimit": 14000,
+    "reviewer": "Religious Affairs"
+  },
+  {
+    "id": 32,
+    "name": "Anjan Dham",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 6200,
+    "capacityLimit": 9000,
+    "reviewer": "Gumla Tourism"
+  },
+  {
+    "id": 33,
+    "name": "Kanke Dam",
+    "category": "Lake/Dam",
+    "status": "Open",
+    "visitorsThisMonth": 7100,
+    "capacityLimit": 10000,
+    "reviewer": "Ranchi Tourism"
+  },
+  {
+    "id": 34,
+    "name": "Usri Falls",
+    "category": "Waterfall",
+    "status": "Open",
+    "visitorsThisMonth": 6600,
+    "capacityLimit": 9500,
+    "reviewer": "Giridih Tourism"
+  },
+  {
+    "id": 35,
+    "name": "Kauleshwari Hill",
+    "category": "Hill/Temple",
+    "status": "Open",
+    "visitorsThisMonth": 5600,
+    "capacityLimit": 8500,
+    "reviewer": "Chatra Tourism"
+  },
+  {
+    "id": 36,
+    "name": "Rani Falls",
+    "category": "Waterfall",
+    "status": "Seasonal",
+    "visitorsThisMonth": 3400,
+    "capacityLimit": 6000,
+    "reviewer": "Forest Dept."
+  },
+  {
+    "id": 37,
+    "name": "Birsa Deer Park",
+    "category": "Wildlife",
+    "status": "Open",
+    "visitorsThisMonth": 4900,
+    "capacityLimit": 8000,
+    "reviewer": "Forest Dept."
+  },
+  {
+    "id": 38,
+    "name": "Lodh Falls",
+    "category": "Waterfall",
+    "status": "Open",
+    "visitorsThisMonth": 8600,
+    "capacityLimit": 12000,
+    "reviewer": "Latehar Tourism"
+  },
+  {
+    "id": 39,
+    "name": "Surya Mandir",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 9100,
+    "capacityLimit": 12500,
+    "reviewer": "Tourism Dept."
+  },
+  {
+    "id": 40,
+    "name": "Chandrapura Thermal Plant View",
+    "category": "Industrial Tourism",
+    "status": "Open",
+    "visitorsThisMonth": 2800,
+    "capacityLimit": 6000,
+    "reviewer": "Energy Dept."
+  },
+  {
+    "id": 41,
+    "name": "Raj Bhavan Ranchi",
+    "category": "Heritage",
+    "status": "Open",
+    "visitorsThisMonth": 4600,
+    "capacityLimit": 7500,
+    "reviewer": "Culture Dept."
+  },
+  {
+    "id": 42,
+    "name": "Jubilee Park",
+    "category": "Garden",
+    "status": "Open",
+    "visitorsThisMonth": 10200,
+    "capacityLimit": 15000,
+    "reviewer": "Jamshedpur Tourism"
+  },
+  {
+    "id": 43,
+    "name": "Hudru Dam",
+    "category": "Lake/Dam",
+    "status": "Open",
+    "visitorsThisMonth": 6700,
+    "capacityLimit": 9500,
+    "reviewer": "Water Dept."
+  },
+  {
+    "id": 44,
+    "name": "Amreshwar Dham",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 7200,
+    "capacityLimit": 10000,
+    "reviewer": "Khunti Tourism"
+  },
+  {
+    "id": 45,
+    "name": "Dharagiri Falls",
+    "category": "Waterfall",
+    "status": "Seasonal",
+    "visitorsThisMonth": 3100,
+    "capacityLimit": 6000,
+    "reviewer": "Forest Dept."
+  },
+  {
+    "id": 46,
+    "name": "Bokaro Steel Plant View",
+    "category": "Industrial Tourism",
+    "status": "Open",
+    "visitorsThisMonth": 3900,
+    "capacityLimit": 7000,
+    "reviewer": "Industry Dept."
+  },
+  {
+    "id": 47,
+    "name": "Ratu Fort",
+    "category": "Heritage",
+    "status": "Open",
+    "visitorsThisMonth": 4200,
+    "capacityLimit": 7500,
+    "reviewer": "Culture Dept."
+  },
+  {
+    "id": 48,
+    "name": "Chhinnamasta Temple",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 9800,
+    "capacityLimit": 13000,
+    "reviewer": "Ramgarh Tourism"
+  },
+  {
+    "id": 49,
+    "name": "Ranchi Lake",
+    "category": "Lake",
+    "status": "Open",
+    "visitorsThisMonth": 8700,
+    "capacityLimit": 12000,
+    "reviewer": "Ranchi Tourism"
+  },
+  {
+    "id": 50,
+    "name": "Bindudham Temple",
+    "category": "Temple",
+    "status": "Open",
+    "visitorsThisMonth": 7600,
+    "capacityLimit": 10000,
+    "reviewer": "Garhwa Tourism"
+  }
+]

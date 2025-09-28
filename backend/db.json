@@ -1,0 +1,94 @@
+[
+  {
+    "id": 1,
+    "user": "React User",
+    "lat": 17.52063770847049,
+    "lng": 78.36713218633784,
+    "time": "2025-09-23T06:53:32.776Z",
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "user": "React User",
+    "lat": 17.52059316067767,
+    "lng": 78.36715951571799,
+    "time": "2025-09-23T07:15:51.986Z",
+    "status": "Active"
+  },
+  {
+    "id": 3,
+    "user": "React User",
+    "lat": 17.520644331704336,
+    "lng": 78.36722033445325,
+    "time": "2025-09-23T08:55:46.004Z",
+    "status": "Active"
+  },
+  {
+    "id": 4,
+    "user": "React User",
+    "lat": 17.520636441108543,
+    "lng": 78.36721799133949,
+    "time": "2025-09-23T08:57:17.203Z",
+    "status": "Active"
+  },
+  {
+    "id": "1ee04e95-6382-4922-bf0c-9639e213fdcf",
+    "user": "React User",
+    "lat": 17.52063546692607,
+    "lng": 78.36722286705576,
+    "type": "General",
+    "status": "Active",
+    "createdAt": "2025-09-23T09:02:49.033Z",
+    "updatedAt": "2025-09-23T09:02:49.033Z"
+  },
+  {
+    "id": "e2ace818-ae05-4018-9a09-328f4886840d",
+    "user": "React User",
+    "lat": 17.52063180757483,
+    "lng": 78.36722026435551,
+    "type": "General",
+    "status": "Active",
+    "createdAt": "2025-09-23T09:27:42.666Z",
+    "updatedAt": "2025-09-23T09:27:42.666Z"
+  },
+  {
+    "id": "f7e27514-94da-473e-9415-aaec22c12ff9",
+    "user": "React User",
+    "lat": 17.52063263135712,
+    "lng": 78.36719889280695,
+    "type": "General",
+    "status": "Active",
+    "createdAt": "2025-09-23T09:35:33.859Z",
+    "updatedAt": "2025-09-23T09:35:33.859Z"
+  },
+  {
+    "id": "f8a2e0c4-35eb-4d76-b73a-7465b2baf554",
+    "user": "React User",
+    "lat": 17.520636999999997,
+    "lng": 78.36719183333334,
+    "type": "General",
+    "status": "Active",
+    "createdAt": "2025-09-23T09:45:06.000Z",
+    "updatedAt": "2025-09-23T09:45:06.000Z"
+  },
+  {
+    "id": "2a5528bd-b7f4-446f-a732-35896443971f",
+    "user": "React User",
+    "lat": 17.520636441108543,
+    "lng": 78.36721799133949,
+    "type": "General",
+    "status": "Active",
+    "createdAt": "2025-09-23T09:59:16.180Z",
+    "updatedAt": "2025-09-23T09:59:16.180Z"
+  },
+  {
+    "id": "f899d0e0-c6bd-4cee-bb4f-a6108297a6db",
+    "user": "React User",
+    "lat": 17.406,
+    "lng": 78.4514,
+    "type": "General",
+    "status": "Active",
+    "createdAt": "2025-09-28T06:04:53.701Z",
+    "updatedAt": "2025-09-28T06:04:53.701Z"
+  }
+]
